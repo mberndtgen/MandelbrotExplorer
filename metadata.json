@@ -1,0 +1,5 @@
+{
+  "name": "Mandelbrot Explorer",
+  "description": "An interactive Mandelbrot set visualizer built with p5.js and React. Users can explore the infinite complexity of the fractal by drawing zoom boxes, with live coordinate tracking and mathematical insights.",
+  "requestFramePermissions": []
+}
